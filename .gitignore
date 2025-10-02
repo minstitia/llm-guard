@@ -1,0 +1,43 @@
+# Created by Gemini Code Assist
+
+### Python / FastAPI Backend ###
+# Virtual Environment
+backend/venv/
+
+# Byte-code and cache
+backend/__pycache__/
+backend/*.pyc
+backend/.pytest_cache/
+backend/.ruff_cache/
+backend/.mypy_cache/
+
+# Build artifacts
+backend/build/
+backend/dist/
+backend/*.egg-info/
+
+### Node.js / Next.js Frontend ###
+# Dependencies
+frontend/node_modules/
+
+# Build output and cache
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+
+# Log files
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Env files
+backend/.env
+frontend/.env.local
+
+### IDE / Editor ###
+.vscode/
+.idea/
+
+### OS ###
+.DS_Store
+Thumbs.db
